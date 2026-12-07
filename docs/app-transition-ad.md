@@ -30,7 +30,7 @@ val popupAdLoader = AdFitPopupAdLoader.create(context, "발급받은 광고단�
 ```kotlin
 // 앱 전환 광고 요청 시작
 popupAdLoader.loadAd(
-    AdFitPopupAdRequest.build(AdFitPopupAd.Type.Transition /* 팝업 광고 타입: 앱 전환 */) {
+    AdFitPopupAdRequest.build {
         setTestModeEnabled(false) // 테스트 모드 설정 (개발 및 테스트 중에만 true)
     },
     object : AdFitPopupAdLoader.OnAdLoadListener /* 광고 요청 결과를 전달받기 위한 콜백 인터페이스 */ {

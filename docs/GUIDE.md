@@ -56,6 +56,8 @@ AdFit SDK를 추가하는 방법은 다음과 같습니다.
    * 기존 앱에 Kotlin 설정 방법: [https://developer.android.com/kotlin/add-kotlin](https://developer.android.com/kotlin/add-kotlin)
    * Google Play Service SDK 설정 방법: [https://developers.google.com/android/guides/setup](https://developers.google.com/android/guides/setup)
 
+   > Kotlin을 사용하는 앱은 Kotlin 2.1.0 이상으로 빌드해야 합니다. 이전 버전으로 빌드하면 SDK와 함께 추가되는 Kotlin 표준 라이브러리를 읽지 못해 컴파일 오류가 발생합니다.
+
    Kotlin DSL — `build.gradle.kts`
     ```kotlin
     dependencies {
